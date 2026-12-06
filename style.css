@@ -75,9 +75,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--mark);outline-offse
 }
 .photo img {
   width: 100%;
-  max-width: 100px;
-  aspect-ratio: 1;
-  object-fit: cover;
-  object-position: center 15%;
+  max-width: 160px;
+  height: auto;
   border: 1.5px solid var(--line);
 }
