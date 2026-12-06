@@ -1,129 +1,70 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal resume website of Muhammad Qayyum Bin Abdul Hamed">
-  <title>Home | Muhammad Qayyum</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Qayyum Hamed — Software Engineer Student</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500&family=Barlow+Condensed:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <a class="brand" href="index.html">MQ.</a>
-    <nav>
-      <a href="index.html" class="active">index.html</a>
-      <a href="hobbies.html">hobbies.html</a>
-      <a href="contact.html">contact.html</a>
-    </nav>
-  </header>
+<header class="top">
+  <span class="brand mono">~/qayyum.hamed</span>
+  <nav class="tabs" aria-label="Pages"><a href="index.html" aria-current="page">home.js</a><a href="hobbies.html">hobbies.md</a><a href="contact.html">contact.json</a></nav>
+  <button id="th" type="button">Light / Dark</button>
+</header>
 
-  <main>
-    <!-- HERO -->
-    <section class="hero">
-      <div class="hero-text">
-        <p class="eyebrow">// HELLO, WELCOME TO MY PORTFOLIO</p>
-        <h1>Hi, I'm Muhammad Qayyum</h1>
-        <h2 class="role">Degree in Information Technology ( Software Engineering Student)</h2>
-        <p>I am 24 years old, I am currently studying Degree in Information Technology and I want to become Software Engineer.</p>
-        <div class="buttons">
-          <a class="btn primary" href="contact.html">Contact Me</a>
-          <a class="btn" href="hobbies.html">My Hobbies</a>
-        </div>
-        <p class="social">
-          <a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noopener">GitHub ↗</a>
-        </p>
-      </div>
+<main>
+<div class="sheet">
+  <section class="t hero" aria-label="Introduction">
+    <div>
+      <h1>Qayyum<br>Hamed</h1>
+      <p class="dim mono"><span>Software engineer student</span><i></i><span>308268</span></p>
+    </div>
+    <pre class="code"><span class="k">const</span> qayyum = {
+  <span class="p">role</span>: <span class="s">"Software Engineer Student"</span>,
+  <span class="p">study</span>: <span class="s">"B.Sc. (Hons) IT, year 3, UUM"</span>,
+  <span class="p">location</span>: <span class="s">"Kedah, Malaysia"</span>,
+};</pre>
+  </section>
 
-      <div class="editor">
-        <div class="editor-bar">
-          <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-          <span class="file">Resume.java</span>
-        </div>
-        <pre><code><span class="line"><span class="kw">public class</span> <span class="cls">Resume</span> {</span>
-<span class="line">  <span class="kw">String</span> name   = <span class="str">"Muhammad Qayyum"</span>;</span>
-<span class="line">  <span class="kw">String</span> matric = <span class="str">"308268"</span>;</span>
-<span class="line">  <span class="kw">String</span> uni    = <span class="str">"YOUR UNIVERSITY"</span>;</span>
-<span class="line">  <span class="kw">boolean</span> learning = <span class="kw">true</span>;</span>
-<span class="line"> </span>
-<span class="line">  <span class="kw">void</span> <span class="fn">goal</span>() {</span>
-<span class="line">    <span class="cm">// become a great engineer</span></span>
-<span class="line">  }</span>
-<span class="line">}</span></code></pre>
-      </div>
-    </section>
+  <section class="t photo" aria-label="Photo">
+    <svg viewBox="0 0 190 190" role="img" aria-label="Profile photo placeholder"><rect x="2" y="2" width="186" height="186" fill="none" stroke="var(--line)" stroke-width="1.5" stroke-dasharray="6 5"/><circle cx="95" cy="76" r="30" fill="none" stroke="var(--line)" stroke-width="1.5"/><path d="M38 186c4-44 28-62 57-62s53 18 57 62" fill="none" stroke="var(--line)" stroke-width="1.5"/><text x="95" y="178" text-anchor="middle" font-size="12" fill="var(--soft)" font-family="monospace">your photo here</text></svg>
+  </section>
 
-    <!-- PHOTO + ABOUT -->
-    <section class="panel intro">
-      <img src="photo.jpg" alt="Photo of Muhammad Qayyum" width="200">
-      <div>
-        <h2>About Me</h2>
-        <p>Previously, I studied Diploma in Multimedia. The reason I switched my learning path is because I interested on how software or system we always use everyday been developed. My curiousity end up me pursuing my degree in IT and since that I always eager to learn and add more knowledge about technology. For my next journey, I hope to gain more experience especially as Software Engineer.</p>
-        <p class="status">● Open to learning and new opportunities</p>
-      </div>
-    </section>
+  <section class="t about"><span class="tag">// about</span>
+    <p>Hello, I’m Muhammad Qayyum Bin Abdul Hamed, a Bachelor of Information Technology student at Universiti Utara Malaysia.</p>
+    <p>My goal is to become a software engineer.</p>
+  </section>
 
-    <!-- STATS -->
-    <section class="stats">
-      <div class="stat"><span>3.27</span>Current CGPA</div>
-      <div class="stat"><span>3.5 years</span>Year of Study</div>
-      <div class="stat"><span>3</span>Web Pages Built</div>
-      <div class="stat"><span>2026</span>Resume Year</div>
-    </section>
+  <article class="t half proj"><span class="tag">// project</span>
+    <h3>ResTraq<i>()</i></h3>
+    <dl><dt>@built</dt><dd>A database system using Java Spring Boot.</dd>
+    <dt>@tools</dt><dd>Java, Spring Boot, SQL, PostgreSQL</dd></dl>
+    <ul class="chips"><li>Java</li><li>Spring Boot</li><li>SQL</li><li>PostgreSQL</li></ul>
+  </article>
 
-    <!-- EDUCATION -->
-    <section class="panel">
-      <h2>Education</h2>
-      <ul class="timeline">
-        <li>
-          <span class="date">2024 – Present</span>
-          <strong>Universiti Utara Malaysia</strong>
-          <p>Bachelor of Science with Honours (Information Technology) / Software Engineering</p>
-        </li>
-        <li>
-          <span class="date">2020 – 2024</span>
-          <strong>Kolej Universiti Islam Selangor (KUIS)</strong>
-          <p>Diploma</p>
-        </li>
-      </ul>
-    </section>
+  
 
-    <!-- SKILLS -->
-    <section class="panel">
-      <h2>Skills</h2>
-      <h3>Programming</h3>
-      <ul class="tags">
-        <li>HTML5</li><li>CSS3</li><li>YOUR LANGUAGE</li>
-      </ul>
-      <h3>Tools</h3>
-      <ul class="tags">
-        <li>Git</li><li>GitHub</li><li>Linux (Fedora)</li><li>Java (Spring Boot)</li>
-      </ul>
-    </section>
+  
 
-    <!-- PROJECTS -->
-    <section class="panel">
-      <h2>Projects</h2>
-      <div class="cards">
-        <article class="card">
-          <p class="label">WEB DEVELOPMENT</p>
-          <h3>Personal Resume Website</h3>
-          <p>A multi-page website built with HTML and CSS and published with GitHub Pages.</p>
-          <ul class="tags"><li>HTML</li><li>CSS</li><li>GitHub Pages</li></ul>
-        </article>
-        <article class="card">
-          <p class="label">SPRING BOOT</p>
-          <h3>ResTraq Database System</h3>
-          <p>Database back-end system using Java Spring Boot.</p>
-          <ul class="tags"><li>Java</li><li>Spring Boot</li><li>IntelliJ</li></ul>
-        </article>
-      </div>
-    </section>
-  </main>
+  <section class="t half"><span class="tag">// stack</span>
+    <pre class="code"><span class="k">const</span> stack = {
+  <span class="p">languages</span>:  [<span class="s">"Java"</span>, <span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JavaScript"</span>],
+  <span class="p">frameworks</span>: [<span class="s">"Spring Boot"</span>],
+  <span class="p">tools</span>:      [<span class="s">"PostgreSQL"</span>, <span class="s">"Postman"</span>, <span class="s">"Docker"</span>],
+};</pre>
+  </section>
 
-  <footer>
-    <span>Matric No: 308268</span>
-    <span>© 2026 Muhammad Qayyum Bin Abdul Hamed</span>
-    <span>UTF-8 | HTML</span>
-  </footer>
+  <section class="t wide"><span class="tag">// git log</span>
+    <ul class="log">
+      <li><b>B.Sc. (Hons) Information Technology</b>, Universiti Utara Malaysia<small>year 3 · CGPA 3.27</small></li>
+      <li><b>ResTraq</b>, database system<small>built with Java, Spring Boot, SQL and PostgreSQL</small></li>
+    </ul>
+  </section>
+</div>
+</main>
+
+<script src="script.js"></script>
 </body>
 </html>
